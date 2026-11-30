@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-30T06:36:39.024765",
-  "generated": "2026年11月30日 06:36",
+  "timestamp": "2026-11-30T22:01:29.151997",
+  "generated": "2026年11月30日 22:01",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -9,7 +9,7 @@
     "AUD": -1,
     "NZD": 2,
     "CAD": 0,
-    "CHF": 0
+    "CHF": 1
   },
   "pairs": [
     {
@@ -103,12 +103,12 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin stays afloat above $60.5k, but rates, regulatory fears persist",
+      "title": "Strategy sells common stock and buys bitcoin in weekly update",
       "summary": ""
     },
     {
       "source": "Investing",
-      "title": "PrimeXBT Celebrates 8 Years of Redefining Crypto Trading with 50% Deposit Bonus",
+      "title": "Bitcoin stays afloat above $60.5k, but rates, regulatory fears persist",
       "summary": ""
     },
     {
@@ -119,33 +119,33 @@
   ],
   "cot": {
     "CHF": {
-      "long": 126410,
-      "short": 65015,
-      "net": 61395,
+      "long": 145682,
+      "short": 64920,
+      "net": 80762,
       "bias": "🟢ロング優勢"
     },
     "GBP": {
-      "long": 44009,
-      "short": 1358,
-      "net": 42651,
+      "long": 43670,
+      "short": 1963,
+      "net": 41707,
       "bias": "🟢ロング優勢"
     },
     "JPY": {
-      "long": 20825,
-      "short": 3883,
-      "net": 16942,
+      "long": 22250,
+      "short": 5289,
+      "net": 16961,
       "bias": "🟢ロング優勢"
     },
     "EUR": {
-      "long": 20825,
-      "short": 3883,
-      "net": 16942,
+      "long": 22250,
+      "short": 5289,
+      "net": 16961,
       "bias": "🟢ロング優勢"
     },
     "AUD": {
-      "long": 374281,
-      "short": 172185,
-      "net": 202096,
+      "long": 490923,
+      "short": 174892,
+      "net": 316031,
       "bias": "🟢ロング優勢"
     }
   },
@@ -158,65 +158,68 @@
     ],
     "AUD": [
       "[中銀] 利下げ方向 (金利差方向)",
-      "[COT] 🟢ロング優勢 (ネット:+202,096)"
+      "[COT] 🟢ロング優勢 (ネット:+316,031)"
     ],
     "NZD": [
       "[中銀] 利上げ方向 (金利差方向)"
+    ],
+    "CHF": [
+      "[COT] 🟢ロング優勢 (ネット:+80,762)"
     ]
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.85,
+    "US_10Y": 4.94,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.09,
-    "DIFF_EURUSD": -1.43,
-    "DIFF_GBPUSD": 0.49,
-    "DIFF_AUDUSD": 0.42
+    "DIFF_USDJPY": 2.19,
+    "DIFF_EURUSD": -1.52,
+    "DIFF_GBPUSD": 0.4,
+    "DIFF_AUDUSD": 0.32
   },
   "prices": {
     "USDJPY": {
-      "today_open": 159.57283,
-      "today_close": 159.69739,
-      "prev_close": 159.58052,
-      "diff": 0.1169,
+      "today_open": 159.49969,
+      "today_close": 159.62181,
+      "prev_close": 159.50469,
+      "diff": 0.1171,
       "diff_pct": 0.07
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 159.69739,
-      "sma20": 159.3667,
-      "sma50": 158.5266,
-      "sma200": 159.1998,
+      "latest": 159.62181,
+      "sma20": 159.3459,
+      "sma50": 158.5421,
+      "sma200": 159.2031,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 67.5,
+      "rsi14": 63.8,
       "high20": 160.295,
       "low20": 158.418,
       "high60": 160.295,
       "low60": 156.0687,
-      "chg5d_pct": 0.31,
-      "chg20d_pct": 0.58
+      "chg5d_pct": 0.22,
+      "chg20d_pct": -0.14
     },
     "EURUSD": {
-      "latest": 1.09152,
-      "sma20": 1.0982,
-      "sma50": 1.1106,
-      "sma200": 1.1401,
+      "latest": 1.08838,
+      "sma20": 1.097,
+      "sma50": 1.11,
+      "sma200": 1.1398,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 34.6,
-      "high20": 1.117,
-      "low20": 1.088,
-      "high60": 1.1286,
-      "low60": 1.088,
-      "chg5d_pct": -0.59,
-      "chg20d_pct": -2.26
+      "rsi14": 28.0,
+      "high20": 1.1103,
+      "low20": 1.0864,
+      "high60": 1.1279,
+      "low60": 1.0864,
+      "chg5d_pct": -0.81,
+      "chg20d_pct": -1.89
     }
   }
 }
