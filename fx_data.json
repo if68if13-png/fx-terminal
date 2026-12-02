@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-01T14:40:25.957948",
-  "generated": "2026年12月01日 14:40",
+  "timestamp": "2026-12-02T12:54:34.622912",
+  "generated": "2026年12月02日 12:54",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -58,13 +58,18 @@
   "news": [
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer fund"
     },
     {
       "source": "Fed",
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
+    },
+    {
+      "source": "Fed",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
     },
     {
       "source": "Fed",
@@ -97,9 +102,9 @@
       "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provi"
     },
     {
-      "source": "Fed",
-      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
+      "source": "Investing",
+      "title": "Bitcoin dips below $60k as Dec recovery stalls on rate hike jitters",
+      "summary": ""
     },
     {
       "source": "Investing",
@@ -164,57 +169,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.94,
+    "US_10Y": 4.93,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.19,
-    "DIFF_EURUSD": -1.52,
-    "DIFF_GBPUSD": 0.4,
-    "DIFF_AUDUSD": 0.32
+    "DIFF_USDJPY": 2.17,
+    "DIFF_EURUSD": -1.51,
+    "DIFF_GBPUSD": 0.41,
+    "DIFF_AUDUSD": 0.33
   },
   "prices": {
     "USDJPY": {
-      "today_open": 159.49969,
-      "today_close": 159.92301,
-      "prev_close": 159.50469,
-      "diff": 0.4183,
-      "diff_pct": 0.26
+      "today_open": 160.87464,
+      "today_close": 161.36383,
+      "prev_close": 160.87488,
+      "diff": 0.489,
+      "diff_pct": 0.3
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 159.92301,
-      "sma20": 159.361,
-      "sma50": 158.5481,
-      "sma200": 159.2046,
+      "latest": 161.36383,
+      "sma20": 159.4849,
+      "sma50": 158.6271,
+      "sma200": 159.2226,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 63.8,
-      "high20": 160.295,
+      "rsi14": 56.0,
+      "high20": 161.4812,
       "low20": 158.418,
-      "high60": 160.295,
+      "high60": 161.4812,
       "low60": 156.0687,
-      "chg5d_pct": 0.41,
-      "chg20d_pct": 0.05
+      "chg5d_pct": 1.13,
+      "chg20d_pct": 0.95
     },
     "EURUSD": {
-      "latest": 1.08899,
-      "sma20": 1.097,
-      "sma50": 1.11,
-      "sma200": 1.1398,
+      "latest": 1.08604,
+      "sma20": 1.0959,
+      "sma50": 1.1093,
+      "sma200": 1.1394,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 28.0,
-      "high20": 1.1103,
-      "low20": 1.0864,
+      "rsi14": 29.1,
+      "high20": 1.1073,
+      "low20": 1.0851,
       "high60": 1.1279,
-      "low60": 1.0864,
-      "chg5d_pct": -0.75,
-      "chg20d_pct": -1.83
+      "low60": 1.0851,
+      "chg5d_pct": -0.69,
+      "chg20d_pct": -1.77
     }
   }
 }
