@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T12:54:34.622912",
-  "generated": "2026年12月02日 12:54",
+  "timestamp": "2026-12-03T17:02:53.614093",
+  "generated": "2026年12月03日 17:02",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -102,16 +102,6 @@
       "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provi"
     },
     {
-      "source": "Investing",
-      "title": "Bitcoin dips below $60k as Dec recovery stalls on rate hike jitters",
-      "summary": ""
-    },
-    {
-      "source": "Investing",
-      "title": "Strategy sells common stock and buys bitcoin in weekly update",
-      "summary": ""
-    },
-    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -169,57 +159,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.93,
+    "US_10Y": 5.06,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.17,
-    "DIFF_EURUSD": -1.51,
-    "DIFF_GBPUSD": 0.41,
-    "DIFF_AUDUSD": 0.33
+    "DIFF_USDJPY": 2.3,
+    "DIFF_EURUSD": -1.64,
+    "DIFF_GBPUSD": 0.28,
+    "DIFF_AUDUSD": 0.21
   },
   "prices": {
     "USDJPY": {
-      "today_open": 160.87464,
-      "today_close": 161.36383,
-      "prev_close": 160.87488,
-      "diff": 0.489,
-      "diff_pct": 0.3
+      "today_open": 160.81149,
+      "today_close": 160.87841,
+      "prev_close": 160.80541,
+      "diff": 0.073,
+      "diff_pct": 0.05
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.36383,
-      "sma20": 159.4849,
-      "sma50": 158.6271,
-      "sma200": 159.2226,
+      "latest": 160.87841,
+      "sma20": 159.5122,
+      "sma50": 158.6673,
+      "sma200": 159.2308,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 56.0,
+      "rsi14": 59.3,
       "high20": 161.4812,
       "low20": 158.418,
       "high60": 161.4812,
       "low60": 156.0687,
-      "chg5d_pct": 1.13,
-      "chg20d_pct": 0.95
+      "chg5d_pct": 0.83,
+      "chg20d_pct": 0.69
     },
     "EURUSD": {
-      "latest": 1.08604,
-      "sma20": 1.0959,
-      "sma50": 1.1093,
-      "sma200": 1.1394,
+      "latest": 1.08185,
+      "sma20": 1.0947,
+      "sma50": 1.1085,
+      "sma200": 1.1389,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 29.1,
-      "high20": 1.1073,
-      "low20": 1.0851,
+      "rsi14": 20.8,
+      "high20": 1.1034,
+      "low20": 1.0807,
       "high60": 1.1279,
-      "low60": 1.0851,
-      "chg5d_pct": -0.69,
-      "chg20d_pct": -1.77
+      "low60": 1.0807,
+      "chg5d_pct": -1.14,
+      "chg20d_pct": -1.87
     }
   }
 }
