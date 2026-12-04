@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-03T17:02:53.614093",
-  "generated": "2026年12月03日 17:02",
+  "timestamp": "2026-12-04T09:31:11.497210",
+  "generated": "2026年12月04日 09:31",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -159,57 +159,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 5.06,
+    "US_10Y": 5.07,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.3,
-    "DIFF_EURUSD": -1.64,
-    "DIFF_GBPUSD": 0.28,
-    "DIFF_AUDUSD": 0.21
+    "DIFF_USDJPY": 2.32,
+    "DIFF_EURUSD": -1.65,
+    "DIFF_GBPUSD": 0.27,
+    "DIFF_AUDUSD": 0.19
   },
   "prices": {
     "USDJPY": {
-      "today_open": 160.81149,
-      "today_close": 160.87841,
-      "prev_close": 160.80541,
-      "diff": 0.073,
-      "diff_pct": 0.05
+      "today_open": 160.69418,
+      "today_close": 161.0796,
+      "prev_close": 160.67551,
+      "diff": 0.4041,
+      "diff_pct": 0.25
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 160.87841,
-      "sma20": 159.5122,
-      "sma50": 158.6673,
-      "sma200": 159.2308,
+      "latest": 161.0796,
+      "sma20": 159.5719,
+      "sma50": 158.7228,
+      "sma200": 159.2409,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 59.3,
+      "rsi14": 71.4,
       "high20": 161.4812,
       "low20": 158.418,
       "high60": 161.4812,
       "low60": 156.0687,
-      "chg5d_pct": 0.83,
-      "chg20d_pct": 0.69
+      "chg5d_pct": 0.94,
+      "chg20d_pct": 0.87
     },
     "EURUSD": {
-      "latest": 1.08185,
-      "sma20": 1.0947,
-      "sma50": 1.1085,
-      "sma200": 1.1389,
+      "latest": 1.08034,
+      "sma20": 1.0937,
+      "sma50": 1.1077,
+      "sma200": 1.1385,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 20.8,
+      "rsi14": 22.3,
       "high20": 1.1034,
-      "low20": 1.0807,
+      "low20": 1.0799,
       "high60": 1.1279,
-      "low60": 1.0807,
-      "chg5d_pct": -1.14,
-      "chg20d_pct": -1.87
+      "low60": 1.0799,
+      "chg5d_pct": -1.24,
+      "chg20d_pct": -1.98
     }
   }
 }
