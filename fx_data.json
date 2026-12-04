@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T09:31:11.497210",
-  "generated": "2026年12月04日 09:31",
+  "timestamp": "2026-12-04T20:24:22.336514",
+  "generated": "2026年12月04日 20:24",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -102,6 +102,11 @@
       "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provi"
     },
     {
+      "source": "Investing",
+      "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030",
+      "summary": ""
+    },
+    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -171,45 +176,45 @@
   },
   "prices": {
     "USDJPY": {
-      "today_open": 160.69418,
-      "today_close": 161.0796,
-      "prev_close": 160.67551,
-      "diff": 0.4041,
-      "diff_pct": 0.25
+      "today_open": 160.68108,
+      "today_close": 160.67173,
+      "prev_close": 160.67695,
+      "diff": -0.0052,
+      "diff_pct": -0.0
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.0796,
-      "sma20": 159.5719,
-      "sma50": 158.7228,
-      "sma200": 159.2409,
+      "latest": 160.67173,
+      "sma20": 159.6053,
+      "sma50": 158.7682,
+      "sma200": 159.2468,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 71.4,
+      "rsi14": 50.2,
       "high20": 161.4812,
       "low20": 158.418,
       "high60": 161.4812,
       "low60": 156.0687,
-      "chg5d_pct": 0.94,
-      "chg20d_pct": 0.87
+      "chg5d_pct": 0.73,
+      "chg20d_pct": 0.67
     },
     "EURUSD": {
-      "latest": 1.08034,
-      "sma20": 1.0937,
-      "sma50": 1.1077,
-      "sma200": 1.1385,
+      "latest": 1.08306,
+      "sma20": 1.0929,
+      "sma50": 1.107,
+      "sma200": 1.1381,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 22.3,
+      "rsi14": 27.1,
       "high20": 1.1034,
-      "low20": 1.0799,
-      "high60": 1.1279,
-      "low60": 1.0799,
-      "chg5d_pct": -1.24,
-      "chg20d_pct": -1.98
+      "low20": 1.079,
+      "high60": 1.1273,
+      "low60": 1.079,
+      "chg5d_pct": -0.53,
+      "chg20d_pct": -1.73
     }
   }
 }
