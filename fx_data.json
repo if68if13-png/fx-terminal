@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T20:24:22.336514",
-  "generated": "2026年12月04日 20:24",
+  "timestamp": "2026-12-05T02:46:27.294067",
+  "generated": "2026年12月05日 02:46",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -9,7 +9,7 @@
     "AUD": -1,
     "NZD": 2,
     "CAD": 0,
-    "CHF": 1
+    "CHF": 0
   },
   "pairs": [
     {
@@ -58,18 +58,23 @@
   "news": [
     {
       "source": "Fed",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "summary": "Federal Reserve Board announces approval of application by First Bancorp"
+    },
+    {
+      "source": "Fed",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer fund"
     },
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
     },
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
     },
     {
       "source": "Fed",
@@ -97,11 +102,6 @@
       "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
     },
     {
-      "source": "Fed",
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provi"
-    },
-    {
       "source": "Investing",
       "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030",
       "summary": ""
@@ -114,33 +114,33 @@
   ],
   "cot": {
     "CHF": {
-      "long": 145682,
-      "short": 64920,
-      "net": 80762,
+      "long": 138982,
+      "short": 72551,
+      "net": 66431,
       "bias": "🟢ロング優勢"
     },
     "GBP": {
-      "long": 43670,
-      "short": 1963,
-      "net": 41707,
+      "long": 44360,
+      "short": 1808,
+      "net": 42552,
       "bias": "🟢ロング優勢"
     },
     "JPY": {
-      "long": 22250,
-      "short": 5289,
-      "net": 16961,
+      "long": 21975,
+      "short": 5118,
+      "net": 16857,
       "bias": "🟢ロング優勢"
     },
     "EUR": {
-      "long": 22250,
-      "short": 5289,
-      "net": 16961,
+      "long": 21975,
+      "short": 5118,
+      "net": 16857,
       "bias": "🟢ロング優勢"
     },
     "AUD": {
-      "long": 490923,
-      "short": 174892,
-      "net": 316031,
+      "long": 492351,
+      "short": 204529,
+      "net": 287822,
       "bias": "🟢ロング優勢"
     }
   },
@@ -153,42 +153,39 @@
     ],
     "AUD": [
       "[中銀] 利下げ方向 (金利差方向)",
-      "[COT] 🟢ロング優勢 (ネット:+316,031)"
+      "[COT] 🟢ロング優勢 (ネット:+287,822)"
     ],
     "NZD": [
       "[中銀] 利上げ方向 (金利差方向)"
-    ],
-    "CHF": [
-      "[COT] 🟢ロング優勢 (ネット:+80,762)"
     ]
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 5.07,
+    "US_10Y": 5.08,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.32,
-    "DIFF_EURUSD": -1.65,
-    "DIFF_GBPUSD": 0.27,
-    "DIFF_AUDUSD": 0.19
+    "DIFF_USDJPY": 2.33,
+    "DIFF_EURUSD": -1.66,
+    "DIFF_GBPUSD": 0.26,
+    "DIFF_AUDUSD": 0.18
   },
   "prices": {
     "USDJPY": {
       "today_open": 160.68108,
-      "today_close": 160.67173,
+      "today_close": 160.698,
       "prev_close": 160.67695,
-      "diff": -0.0052,
-      "diff_pct": -0.0
+      "diff": 0.0211,
+      "diff_pct": 0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 160.67173,
-      "sma20": 159.6053,
-      "sma50": 158.7682,
-      "sma200": 159.2468,
+      "latest": 160.698,
+      "sma20": 159.6066,
+      "sma50": 158.7687,
+      "sma200": 159.2469,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -197,12 +194,12 @@
       "low20": 158.418,
       "high60": 161.4812,
       "low60": 156.0687,
-      "chg5d_pct": 0.73,
-      "chg20d_pct": 0.67
+      "chg5d_pct": 0.75,
+      "chg20d_pct": 0.69
     },
     "EURUSD": {
-      "latest": 1.08306,
-      "sma20": 1.0929,
+      "latest": 1.08272,
+      "sma20": 1.0928,
       "sma50": 1.107,
       "sma200": 1.1381,
       "vs_sma20": "下",
@@ -213,8 +210,8 @@
       "low20": 1.079,
       "high60": 1.1273,
       "low60": 1.079,
-      "chg5d_pct": -0.53,
-      "chg20d_pct": -1.73
+      "chg5d_pct": -0.56,
+      "chg20d_pct": -1.76
     }
   }
 }
