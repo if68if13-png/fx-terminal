@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-05T02:46:27.294067",
-  "generated": "2026年12月05日 02:46",
+  "timestamp": "2026-12-05T11:33:32.950314",
+  "generated": "2026年12月05日 11:33",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -102,11 +102,6 @@
       "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
     },
     {
-      "source": "Investing",
-      "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030",
-      "summary": ""
-    },
-    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -174,16 +169,16 @@
   "prices": {
     "USDJPY": {
       "today_open": 160.68108,
-      "today_close": 160.698,
+      "today_close": 160.69844,
       "prev_close": 160.67695,
-      "diff": 0.0211,
+      "diff": 0.0215,
       "diff_pct": 0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 160.698,
-      "sma20": 159.6066,
+      "latest": 160.69844,
+      "sma20": 159.6067,
       "sma50": 158.7687,
       "sma200": 159.2469,
       "vs_sma20": "上",
