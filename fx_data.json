@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T04:00:45.879364",
-  "generated": "2026年12月08日 04:00",
+  "timestamp": "2026-12-08T17:45:44.645133",
+  "generated": "2026年12月08日 17:45",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -103,12 +103,12 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
+      "title": "Bitcoin muted at $46k with encryption upgrades, Fed in focus",
       "summary": ""
     },
     {
       "source": "Investing",
-      "title": "Strategy sells MSTR shares, buys bitcoin, and repurchases STRC stock",
+      "title": "Taurus Integrates Crystal Intelligence To Add Real-time Crypto Risk Monitoring",
       "summary": ""
     },
     {
@@ -179,18 +179,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 160.32794,
-      "today_close": 160.45468,
+      "today_close": 160.72891,
       "prev_close": 160.32747,
-      "diff": 0.1272,
-      "diff_pct": 0.08
+      "diff": 0.4014,
+      "diff_pct": 0.25
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 160.45468,
-      "sma20": 159.7703,
-      "sma50": 158.9055,
-      "sma200": 159.2685,
+      "latest": 160.72891,
+      "sma20": 159.7841,
+      "sma50": 158.911,
+      "sma200": 159.2699,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -199,11 +199,11 @@
       "low20": 158.418,
       "high60": 161.4812,
       "low60": 156.0687,
-      "chg5d_pct": -0.14,
-      "chg20d_pct": 0.69
+      "chg5d_pct": 0.03,
+      "chg20d_pct": 0.86
     },
     "EURUSD": {
-      "latest": 1.08661,
+      "latest": 1.08676,
       "sma20": 1.0908,
       "sma50": 1.1048,
       "sma200": 1.137,
@@ -215,8 +215,8 @@
       "low20": 1.079,
       "high60": 1.1273,
       "low60": 1.079,
-      "chg5d_pct": 0.41,
-      "chg20d_pct": -0.9
+      "chg5d_pct": 0.42,
+      "chg20d_pct": -0.89
     }
   }
 }
