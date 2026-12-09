@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-09T03:19:44.710489",
-  "generated": "2026年12月09日 03:19",
+  "timestamp": "2026-12-09T20:04:10.978630",
+  "generated": "2026年12月09日 20:04",
   "scores": {
-    "USD": 2,
+    "USD": 3,
     "JPY": 0,
     "EUR": 0,
     "GBP": 2,
@@ -15,23 +15,23 @@
     {
       "pair": "AUDUSD",
       "direction": "強くショート",
-      "diff": -3,
+      "diff": -4,
       "base_score": -1,
-      "quote_score": 2
+      "quote_score": 3
     },
     {
       "pair": "USDJPY",
-      "direction": "ロング優勢",
-      "diff": 2,
-      "base_score": 2,
+      "direction": "強くロング",
+      "diff": 3,
+      "base_score": 3,
       "quote_score": 0
     },
     {
       "pair": "EURUSD",
-      "direction": "ショート優勢",
-      "diff": -2,
+      "direction": "強くショート",
+      "diff": -3,
       "base_score": 0,
-      "quote_score": 2
+      "quote_score": 3
     },
     {
       "pair": "GBPJPY",
@@ -43,9 +43,9 @@
     {
       "pair": "GBPUSD",
       "direction": "様子見",
-      "diff": 0,
+      "diff": -1,
       "base_score": 2,
-      "quote_score": 2
+      "quote_score": 3
     },
     {
       "pair": "EURJPY",
@@ -58,6 +58,16 @@
   "news": [
     {
       "source": "Fed",
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "Federal Reserve issues FOMC statement"
+    },
+    {
+      "source": "Fed",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+    },
+    {
+      "source": "Fed",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "summary": "Federal Reserve Board announces approval of application by First Bancorp"
     },
@@ -68,13 +78,13 @@
     },
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
     },
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
     },
     {
       "source": "Fed",
@@ -97,9 +107,9 @@
       "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp"
     },
     {
-      "source": "Fed",
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
+      "source": "Investing",
+      "title": "Bitcoin reclaims $50k ahead of Fed rate hike; GameStop dumps all its coins",
+      "summary": ""
     },
     {
       "source": "Investing",
@@ -151,7 +161,8 @@
   },
   "reasons": {
     "USD": [
-      "[中銀] 利上げ方向 (金利差方向)"
+      "[中銀] 利上げ方向 (金利差方向)",
+      "[強気] Bitcoin reclaims $50k ahead of Fed rate hike; GameStop "
     ],
     "GBP": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -178,45 +189,45 @@
   },
   "prices": {
     "USDJPY": {
-      "today_open": 160.78524,
-      "today_close": 160.85084,
-      "prev_close": 160.78394,
-      "diff": 0.0669,
-      "diff_pct": 0.04
+      "today_open": 161.13392,
+      "today_close": 161.1626,
+      "prev_close": 161.14725,
+      "diff": 0.0153,
+      "diff_pct": 0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 160.85084,
-      "sma20": 159.8415,
-      "sma50": 158.9637,
-      "sma200": 159.2783,
+      "latest": 161.1626,
+      "sma20": 159.9883,
+      "sma50": 159.0288,
+      "sma200": 159.2909,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 55.5,
-      "high20": 161.4812,
-      "low20": 158.418,
-      "high60": 161.4812,
+      "rsi14": 39.3,
+      "high20": 161.6917,
+      "low20": 158.4267,
+      "high60": 161.6917,
       "low60": 156.0687,
-      "chg5d_pct": 0.11,
-      "chg20d_pct": 0.68
+      "chg5d_pct": 0.29,
+      "chg20d_pct": 1.67
     },
     "EURUSD": {
-      "latest": 1.08676,
-      "sma20": 1.0902,
-      "sma50": 1.1041,
-      "sma200": 1.1366,
+      "latest": 1.08841,
+      "sma20": 1.0899,
+      "sma50": 1.1034,
+      "sma200": 1.1363,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 21.8,
+      "rsi14": 31.0,
       "high20": 1.1005,
       "low20": 1.079,
       "high60": 1.1273,
       "low60": 1.079,
-      "chg5d_pct": 0.34,
-      "chg20d_pct": -0.97
+      "chg5d_pct": 0.51,
+      "chg20d_pct": -0.78
     }
   }
 }
