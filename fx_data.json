@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T20:04:10.978630",
-  "generated": "2026年12月09日 20:04",
+  "timestamp": "2026-12-10T09:13:21.746083",
+  "generated": "2026年12月10日 09:13",
   "scores": {
     "USD": 3,
     "JPY": 0,
@@ -108,7 +108,12 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin reclaims $50k ahead of Fed rate hike; GameStop dumps all its coins",
+      "title": "Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
+      "summary": ""
+    },
+    {
+      "source": "Investing",
+      "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
       "summary": ""
     },
     {
@@ -162,7 +167,7 @@
   "reasons": {
     "USD": [
       "[中銀] 利上げ方向 (金利差方向)",
-      "[強気] Bitcoin reclaims $50k ahead of Fed rate hike; GameStop "
+      "[強気] Bitcoin pares gains after Fed forecasts two rate hikes "
     ],
     "GBP": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -190,18 +195,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 161.13392,
-      "today_close": 161.1626,
+      "today_close": 161.10634,
       "prev_close": 161.14725,
-      "diff": 0.0153,
-      "diff_pct": 0.01
+      "diff": -0.0409,
+      "diff_pct": -0.03
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.1626,
-      "sma20": 159.9883,
-      "sma50": 159.0288,
-      "sma200": 159.2909,
+      "latest": 161.10634,
+      "sma20": 159.9855,
+      "sma50": 159.0277,
+      "sma200": 159.2906,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -210,12 +215,12 @@
       "low20": 158.4267,
       "high60": 161.6917,
       "low60": 156.0687,
-      "chg5d_pct": 0.29,
-      "chg20d_pct": 1.67
+      "chg5d_pct": 0.26,
+      "chg20d_pct": 1.63
     },
     "EURUSD": {
-      "latest": 1.08841,
-      "sma20": 1.0899,
+      "latest": 1.08565,
+      "sma20": 1.0897,
       "sma50": 1.1034,
       "sma200": 1.1363,
       "vs_sma20": "下",
@@ -226,8 +231,8 @@
       "low20": 1.079,
       "high60": 1.1273,
       "low60": 1.079,
-      "chg5d_pct": 0.51,
-      "chg20d_pct": -0.78
+      "chg5d_pct": 0.25,
+      "chg20d_pct": -1.03
     }
   }
 }
