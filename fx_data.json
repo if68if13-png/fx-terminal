@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T05:24:24.774241",
-  "generated": "2026年12月11日 05:24",
+  "timestamp": "2026-12-11T22:56:59.381766",
+  "generated": "2026年12月11日 22:56",
   "scores": {
     "USD": 3,
     "JPY": 0,
@@ -58,6 +58,11 @@
   "news": [
     {
       "source": "Fed",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, a"
+    },
+    {
+      "source": "Fed",
       "title": "Federal Reserve issues FOMC statement",
       "summary": "Federal Reserve issues FOMC statement"
     },
@@ -78,13 +83,13 @@
     },
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
     },
     {
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
     },
     {
       "source": "Fed",
@@ -95,11 +100,6 @@
       "source": "Fed",
       "title": "Federal Reserve announces College Fed Challenge winners",
       "summary": "Federal Reserve announces College Fed Challenge winners"
-    },
-    {
-      "source": "Fed",
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and prac"
     },
     {
       "source": "Investing",
@@ -122,11 +122,6 @@
       "summary": ""
     },
     {
-      "source": "Investing",
-      "title": "Taurus Integrates Crystal Intelligence To Add Real-time Crypto Risk Monitoring",
-      "summary": ""
-    },
-    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -134,33 +129,33 @@
   ],
   "cot": {
     "CHF": {
-      "long": 138982,
-      "short": 72551,
-      "net": 66431,
+      "long": 141451,
+      "short": 86382,
+      "net": 55069,
       "bias": "🟢ロング優勢"
     },
     "GBP": {
-      "long": 44360,
-      "short": 1808,
-      "net": 42552,
+      "long": 46720,
+      "short": 1358,
+      "net": 45362,
       "bias": "🟢ロング優勢"
     },
     "JPY": {
-      "long": 21975,
-      "short": 5118,
-      "net": 16857,
+      "long": 23421,
+      "short": 4689,
+      "net": 18732,
       "bias": "🟢ロング優勢"
     },
     "EUR": {
-      "long": 21975,
-      "short": 5118,
-      "net": 16857,
+      "long": 23421,
+      "short": 4689,
+      "net": 18732,
       "bias": "🟢ロング優勢"
     },
     "AUD": {
-      "long": 492351,
-      "short": 204529,
-      "net": 287822,
+      "long": 515829,
+      "short": 209875,
+      "net": 305954,
       "bias": "🟢ロング優勢"
     }
   },
@@ -174,7 +169,7 @@
     ],
     "AUD": [
       "[中銀] 利下げ方向 (金利差方向)",
-      "[COT] 🟢ロング優勢 (ネット:+287,822)"
+      "[COT] 🟢ロング優勢 (ネット:+305,954)"
     ],
     "NZD": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -182,57 +177,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.92,
+    "US_10Y": 4.93,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
     "DIFF_USDJPY": 2.17,
-    "DIFF_EURUSD": -1.5,
-    "DIFF_GBPUSD": 0.42,
-    "DIFF_AUDUSD": 0.34
+    "DIFF_EURUSD": -1.51,
+    "DIFF_GBPUSD": 0.41,
+    "DIFF_AUDUSD": 0.33
   },
   "prices": {
     "USDJPY": {
-      "today_open": 161.67473,
-      "today_close": 161.62369,
-      "prev_close": 161.67764,
-      "diff": -0.0539,
+      "today_open": 161.4076,
+      "today_close": 161.35877,
+      "prev_close": 161.4066,
+      "diff": -0.0478,
       "diff_pct": -0.03
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.62369,
-      "sma20": 160.1669,
-      "sma50": 159.1342,
-      "sma200": 159.3069,
+      "latest": 161.35877,
+      "sma20": 160.2986,
+      "sma50": 159.2201,
+      "sma200": 159.3161,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 40.8,
+      "rsi14": 46.9,
       "high20": 161.7498,
       "low20": 158.4641,
       "high60": 161.7498,
       "low60": 156.0687,
-      "chg5d_pct": 0.6,
-      "chg20d_pct": 1.93
+      "chg5d_pct": 0.64,
+      "chg20d_pct": 1.8
     },
     "EURUSD": {
-      "latest": 1.07751,
-      "sma20": 1.0883,
-      "sma50": 1.1023,
-      "sma200": 1.1358,
+      "latest": 1.07867,
+      "sma20": 1.0874,
+      "sma50": 1.1015,
+      "sma200": 1.1354,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 34.5,
+      "rsi14": 33.7,
       "high20": 1.1005,
       "low20": 1.0755,
       "high60": 1.1273,
       "low60": 1.0755,
-      "chg5d_pct": -0.46,
-      "chg20d_pct": -1.76
+      "chg5d_pct": -0.79,
+      "chg20d_pct": -1.67
     }
   }
 }
