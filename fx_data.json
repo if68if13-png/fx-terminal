@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-10T09:13:21.746083",
-  "generated": "2026年12月10日 09:13",
+  "timestamp": "2026-12-11T05:24:24.774241",
+  "generated": "2026年12月11日 05:24",
   "scores": {
     "USD": 3,
     "JPY": 0,
@@ -102,13 +102,13 @@
       "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and prac"
     },
     {
-      "source": "Fed",
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp"
+      "source": "Investing",
+      "title": "Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower",
+      "summary": ""
     },
     {
       "source": "Investing",
-      "title": "Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
+      "title": "Plether Launches Dollar Index Perpetual DEX on Arbitrum One",
       "summary": ""
     },
     {
@@ -182,57 +182,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 5.01,
+    "US_10Y": 4.92,
     "JP_10Y": 2.755,
     "DE_10Y": 3.4159090909,
     "GB_10Y": 5.3393,
     "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.25,
-    "DIFF_EURUSD": -1.59,
-    "DIFF_GBPUSD": 0.33,
-    "DIFF_AUDUSD": 0.25
+    "DIFF_USDJPY": 2.17,
+    "DIFF_EURUSD": -1.5,
+    "DIFF_GBPUSD": 0.42,
+    "DIFF_AUDUSD": 0.34
   },
   "prices": {
     "USDJPY": {
-      "today_open": 161.13392,
-      "today_close": 161.10634,
-      "prev_close": 161.14725,
-      "diff": -0.0409,
+      "today_open": 161.67473,
+      "today_close": 161.62369,
+      "prev_close": 161.67764,
+      "diff": -0.0539,
       "diff_pct": -0.03
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.10634,
-      "sma20": 159.9855,
-      "sma50": 159.0277,
-      "sma200": 159.2906,
+      "latest": 161.62369,
+      "sma20": 160.1669,
+      "sma50": 159.1342,
+      "sma200": 159.3069,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 39.3,
-      "high20": 161.6917,
-      "low20": 158.4267,
-      "high60": 161.6917,
+      "rsi14": 40.8,
+      "high20": 161.7498,
+      "low20": 158.4641,
+      "high60": 161.7498,
       "low60": 156.0687,
-      "chg5d_pct": 0.26,
-      "chg20d_pct": 1.63
+      "chg5d_pct": 0.6,
+      "chg20d_pct": 1.93
     },
     "EURUSD": {
-      "latest": 1.08565,
-      "sma20": 1.0897,
-      "sma50": 1.1034,
-      "sma200": 1.1363,
+      "latest": 1.07751,
+      "sma20": 1.0883,
+      "sma50": 1.1023,
+      "sma200": 1.1358,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 31.0,
+      "rsi14": 34.5,
       "high20": 1.1005,
-      "low20": 1.079,
+      "low20": 1.0755,
       "high60": 1.1273,
-      "low60": 1.079,
-      "chg5d_pct": 0.25,
-      "chg20d_pct": -1.03
+      "low60": 1.0755,
+      "chg5d_pct": -0.46,
+      "chg20d_pct": -1.76
     }
   }
 }
