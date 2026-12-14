@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-13T20:58:54.901363",
-  "generated": "2026年12月13日 20:58",
+  "timestamp": "2026-12-14T09:27:06.850785",
+  "generated": "2026年12月14日 09:27",
   "scores": {
-    "USD": 3,
+    "USD": 2,
     "JPY": 0,
     "EUR": 0,
     "GBP": 2,
@@ -15,23 +15,23 @@
     {
       "pair": "AUDUSD",
       "direction": "強くショート",
-      "diff": -4,
+      "diff": -3,
       "base_score": -1,
-      "quote_score": 3
+      "quote_score": 2
     },
     {
       "pair": "USDJPY",
-      "direction": "強くロング",
-      "diff": 3,
-      "base_score": 3,
+      "direction": "ロング優勢",
+      "diff": 2,
+      "base_score": 2,
       "quote_score": 0
     },
     {
       "pair": "EURUSD",
-      "direction": "強くショート",
-      "diff": -3,
+      "direction": "ショート優勢",
+      "diff": -2,
       "base_score": 0,
-      "quote_score": 3
+      "quote_score": 2
     },
     {
       "pair": "GBPJPY",
@@ -43,9 +43,9 @@
     {
       "pair": "GBPUSD",
       "direction": "様子見",
-      "diff": -1,
+      "diff": 0,
       "base_score": 2,
-      "quote_score": 3
+      "quote_score": 2
     },
     {
       "pair": "EURJPY",
@@ -103,17 +103,17 @@
     },
     {
       "source": "Investing",
+      "title": "Bitcoin stalls at $47.5k as rates, security jitters persist",
+      "summary": ""
+    },
+    {
+      "source": "Investing",
       "title": "Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower",
       "summary": ""
     },
     {
       "source": "Investing",
       "title": "Plether Launches Dollar Index Perpetual DEX on Arbitrum One",
-      "summary": ""
-    },
-    {
-      "source": "Investing",
-      "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
       "summary": ""
     },
     {
@@ -156,8 +156,7 @@
   },
   "reasons": {
     "USD": [
-      "[中銀] 利上げ方向 (金利差方向)",
-      "[強気] Bitcoin pares gains after Fed forecasts two rate hikes "
+      "[中銀] 利上げ方向 (金利差方向)"
     ],
     "GBP": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -185,32 +184,32 @@
   "prices": {
     "USDJPY": {
       "today_open": 161.40392,
-      "today_close": 161.38777,
+      "today_close": 161.86535,
       "prev_close": 161.36466,
-      "diff": 0.0231,
-      "diff_pct": 0.01
+      "diff": 0.5007,
+      "diff_pct": 0.31
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.38777,
-      "sma20": 160.5237,
-      "sma50": 159.3992,
-      "sma200": 159.3357,
+      "latest": 161.86535,
+      "sma20": 160.5476,
+      "sma50": 159.4088,
+      "sma200": 159.3381,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
       "rsi14": 49.7,
-      "high20": 161.7498,
+      "high20": 161.8886,
       "low20": 158.6548,
-      "high60": 161.7498,
+      "high60": 161.8886,
       "low60": 156.0687,
-      "chg5d_pct": 0.15,
-      "chg20d_pct": 1.36
+      "chg5d_pct": 0.45,
+      "chg20d_pct": 1.65
     },
     "EURUSD": {
-      "latest": 1.0784,
-      "sma20": 1.0859,
+      "latest": 1.07634,
+      "sma20": 1.0858,
       "sma50": 1.0998,
       "sma200": 1.1345,
       "vs_sma20": "下",
@@ -221,8 +220,8 @@
       "low20": 1.0755,
       "high60": 1.1273,
       "low60": 1.0755,
-      "chg5d_pct": -0.91,
-      "chg20d_pct": -1.66
+      "chg5d_pct": -1.09,
+      "chg20d_pct": -1.84
     }
   }
 }
