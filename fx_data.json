@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15T09:35:29.272099",
-  "generated": "2026年12月15日 09:35",
+  "timestamp": "2026-12-16T05:38:08.903004",
+  "generated": "2026年12月16日 05:38",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -103,7 +103,17 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite",
+      "title": "Synergy Network Launches Stage 2 SNRG Presale at $0.0098 to Accelerate Network Development",
+      "summary": ""
+    },
+    {
+      "source": "Investing",
+      "title": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
+      "summary": ""
+    },
+    {
+      "source": "Investing",
+      "title": "Bitcoin pares a chunk of losses, but remains under pressure amid AI, rate jitters",
       "summary": ""
     },
     {
@@ -166,57 +176,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.88,
-    "JP_10Y": 2.755,
-    "DE_10Y": 3.4159090909,
-    "GB_10Y": 5.3393,
-    "AU_10Y": 5.265,
-    "DIFF_USDJPY": 2.12,
-    "DIFF_EURUSD": -1.46,
-    "DIFF_GBPUSD": 0.46,
-    "DIFF_AUDUSD": 0.38
+    "US_10Y": 4.86,
+    "JP_10Y": 2.64,
+    "DE_10Y": 3.2955,
+    "GB_10Y": 5.1974,
+    "AU_10Y": 4.993,
+    "DIFF_USDJPY": 2.22,
+    "DIFF_EURUSD": -1.56,
+    "DIFF_GBPUSD": 0.34,
+    "DIFF_AUDUSD": 0.13
   },
   "prices": {
     "USDJPY": {
-      "today_open": 161.83395,
-      "today_close": 161.84836,
-      "prev_close": 161.82977,
-      "diff": 0.0186,
-      "diff_pct": 0.01
+      "today_open": 161.77381,
+      "today_close": 162.00503,
+      "prev_close": 161.77232,
+      "diff": 0.2327,
+      "diff_pct": 0.14
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.84836,
-      "sma20": 160.6782,
-      "sma50": 159.4951,
-      "sma200": 159.3508,
+      "latest": 162.00503,
+      "sma20": 160.811,
+      "sma50": 159.575,
+      "sma200": 159.3641,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 50.5,
-      "high20": 161.9893,
-      "low20": 158.9558,
-      "high60": 161.9893,
+      "rsi14": 67.6,
+      "high20": 162.1143,
+      "low20": 159.1409,
+      "high60": 162.1143,
       "low60": 156.0687,
-      "chg5d_pct": 0.11,
-      "chg20d_pct": 1.66
+      "chg5d_pct": 0.37,
+      "chg20d_pct": 1.72
     },
     "EURUSD": {
-      "latest": 1.07325,
-      "sma20": 1.0845,
-      "sma50": 1.0988,
-      "sma200": 1.134,
+      "latest": 1.07396,
+      "sma20": 1.0835,
+      "sma50": 1.0981,
+      "sma200": 1.1336,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 31.7,
-      "high20": 1.0989,
+      "rsi14": 28.1,
+      "high20": 1.0985,
       "low20": 1.0723,
       "high60": 1.1273,
       "low60": 1.0723,
-      "chg5d_pct": -0.29,
-      "chg20d_pct": -2.25
+      "chg5d_pct": -0.4,
+      "chg20d_pct": -2.12
     }
   }
 }
