@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16T16:46:22.332651",
-  "generated": "2026年12月16日 16:46",
+  "timestamp": "2026-12-16T23:48:03.023113",
+  "generated": "2026年12月16日 23:48",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -103,7 +103,7 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin drops to $43k amid little relief from rate hike jitters",
+      "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
       "summary": ""
     },
     {
@@ -129,33 +129,33 @@
   ],
   "cot": {
     "CHF": {
-      "long": 141451,
-      "short": 86382,
-      "net": 55069,
+      "long": 143501,
+      "short": 84767,
+      "net": 58734,
       "bias": "🟢ロング優勢"
     },
     "GBP": {
-      "long": 46720,
+      "long": 53716,
       "short": 1358,
-      "net": 45362,
+      "net": 52358,
       "bias": "🟢ロング優勢"
     },
     "JPY": {
-      "long": 23421,
-      "short": 4689,
-      "net": 18732,
+      "long": 23782,
+      "short": 4823,
+      "net": 18959,
       "bias": "🟢ロング優勢"
     },
     "EUR": {
-      "long": 23421,
-      "short": 4689,
-      "net": 18732,
+      "long": 23782,
+      "short": 4823,
+      "net": 18959,
       "bias": "🟢ロング優勢"
     },
     "AUD": {
-      "long": 515829,
-      "short": 209875,
-      "net": 305954,
+      "long": 481588,
+      "short": 205962,
+      "net": 275626,
       "bias": "🟢ロング優勢"
     }
   },
@@ -168,7 +168,7 @@
     ],
     "AUD": [
       "[中銀] 利下げ方向 (金利差方向)",
-      "[COT] 🟢ロング優勢 (ネット:+305,954)"
+      "[COT] 🟢ロング優勢 (ネット:+275,626)"
     ],
     "NZD": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -176,57 +176,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.86,
+    "US_10Y": 4.84,
     "JP_10Y": 2.64,
     "DE_10Y": 3.2955,
     "GB_10Y": 5.1974,
     "AU_10Y": 4.993,
-    "DIFF_USDJPY": 2.22,
-    "DIFF_EURUSD": -1.56,
-    "DIFF_GBPUSD": 0.34,
-    "DIFF_AUDUSD": 0.13
+    "DIFF_USDJPY": 2.2,
+    "DIFF_EURUSD": -1.54,
+    "DIFF_GBPUSD": 0.36,
+    "DIFF_AUDUSD": 0.15
   },
   "prices": {
     "USDJPY": {
-      "today_open": 161.77381,
-      "today_close": 162.19691,
-      "prev_close": 161.77232,
-      "diff": 0.4246,
-      "diff_pct": 0.26
+      "today_open": 162.24812,
+      "today_close": 162.15179,
+      "prev_close": 162.24722,
+      "diff": -0.0954,
+      "diff_pct": -0.06
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 162.19691,
-      "sma20": 160.8206,
-      "sma50": 159.5788,
-      "sma200": 159.365,
+      "latest": 162.15179,
+      "sma20": 160.9523,
+      "sma50": 159.6634,
+      "sma200": 159.3793,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 67.6,
-      "high20": 162.2078,
-      "low20": 159.1409,
-      "high60": 162.2078,
+      "rsi14": 66.4,
+      "high20": 162.2706,
+      "low20": 159.3868,
+      "high60": 162.2706,
       "low60": 156.0687,
-      "chg5d_pct": 0.49,
-      "chg20d_pct": 1.84
+      "chg5d_pct": 0.53,
+      "chg20d_pct": 1.62
     },
     "EURUSD": {
-      "latest": 1.06742,
-      "sma20": 1.0832,
-      "sma50": 1.098,
-      "sma200": 1.1336,
+      "latest": 1.06719,
+      "sma20": 1.0818,
+      "sma50": 1.097,
+      "sma200": 1.1331,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 28.1,
-      "high20": 1.0985,
-      "low20": 1.0672,
+      "rsi14": 30.1,
+      "high20": 1.0958,
+      "low20": 1.0662,
       "high60": 1.1273,
-      "low60": 1.0672,
-      "chg5d_pct": -1.01,
-      "chg20d_pct": -2.72
+      "low60": 1.0662,
+      "chg5d_pct": -1.09,
+      "chg20d_pct": -2.41
     }
   }
 }
