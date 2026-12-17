@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T12:30:14.713968",
-  "generated": "2026年12月17日 12:30",
+  "timestamp": "2026-12-17T19:32:21.515895",
+  "generated": "2026年12月17日 19:32",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -58,6 +58,16 @@
   "news": [
     {
       "source": "Fed",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank"
+    },
+    {
+      "source": "Fed",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank"
+    },
+    {
+      "source": "Fed",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, a"
     },
@@ -92,16 +102,6 @@
       "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage lo"
     },
     {
-      "source": "Fed",
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026"
-    },
-    {
-      "source": "Fed",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "summary": "Federal Reserve announces College Fed Challenge winners"
-    },
-    {
       "source": "Investing",
       "title": "Claireline 2026 Stablecoin Year End Report Finds Supply Fell 7% While Each USDC Dollar Moved About 190 Times",
       "summary": ""
@@ -109,16 +109,6 @@
     {
       "source": "Investing",
       "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
-      "summary": ""
-    },
-    {
-      "source": "Investing",
-      "title": "Synergy Network Launches Stage 2 SNRG Presale at $0.0098 to Accelerate Network Development",
-      "summary": ""
-    },
-    {
-      "source": "Investing",
-      "title": "Bitcoin pares a chunk of losses, but remains under pressure amid AI, rate jitters",
       "summary": ""
     },
     {
@@ -189,18 +179,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 162.24812,
-      "today_close": 161.82957,
+      "today_close": 161.47573,
       "prev_close": 162.24722,
-      "diff": -0.4177,
-      "diff_pct": -0.26
+      "diff": -0.7715,
+      "diff_pct": -0.48
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.82957,
-      "sma20": 160.9362,
-      "sma50": 159.657,
-      "sma200": 159.3777,
+      "latest": 161.47573,
+      "sma20": 160.9185,
+      "sma50": 159.6499,
+      "sma200": 159.3759,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -209,12 +199,12 @@
       "low20": 159.3868,
       "high60": 162.2706,
       "low60": 156.0687,
-      "chg5d_pct": 0.33,
-      "chg20d_pct": 1.42
+      "chg5d_pct": 0.11,
+      "chg20d_pct": 1.2
     },
     "EURUSD": {
-      "latest": 1.07029,
-      "sma20": 1.082,
+      "latest": 1.07178,
+      "sma20": 1.0821,
       "sma50": 1.0971,
       "sma200": 1.1331,
       "vs_sma20": "下",
@@ -225,8 +215,8 @@
       "low20": 1.0662,
       "high60": 1.1273,
       "low60": 1.0662,
-      "chg5d_pct": -0.81,
-      "chg20d_pct": -2.13
+      "chg5d_pct": -0.67,
+      "chg20d_pct": -1.99
     }
   }
 }
