@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18T21:39:42.153694",
-  "generated": "2026年12月18日 21:39",
+  "timestamp": "2026-12-19T04:07:44.921278",
+  "generated": "2026年12月19日 04:07",
   "scores": {
     "USD": 2,
     "JPY": 1,
@@ -107,11 +107,6 @@
       "summary": ""
     },
     {
-      "source": "Investing",
-      "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
-      "summary": ""
-    },
-    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -182,18 +177,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 161.66785,
-      "today_close": 161.81382,
+      "today_close": 161.76282,
       "prev_close": 161.66676,
-      "diff": 0.1471,
-      "diff_pct": 0.09
+      "diff": 0.0961,
+      "diff_pct": 0.06
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.81382,
-      "sma20": 161.1349,
-      "sma50": 159.8084,
-      "sma200": 159.3952,
+      "latest": 161.76282,
+      "sma20": 161.1324,
+      "sma50": 159.8074,
+      "sma200": 159.3949,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -202,11 +197,11 @@
       "low20": 159.3868,
       "high60": 162.2706,
       "low60": 156.0687,
-      "chg5d_pct": -0.01,
-      "chg20d_pct": 1.4
+      "chg5d_pct": -0.04,
+      "chg20d_pct": 1.37
     },
     "EURUSD": {
-      "latest": 1.06658,
+      "latest": 1.06667,
       "sma20": 1.0795,
       "sma50": 1.0951,
       "sma200": 1.1321,
@@ -218,7 +213,7 @@
       "low20": 1.0662,
       "high60": 1.1273,
       "low60": 1.0662,
-      "chg5d_pct": -0.72,
+      "chg5d_pct": -0.71,
       "chg20d_pct": -2.49
     }
   }
