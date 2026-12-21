@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-21T14:26:14.230564",
-  "generated": "2026年12月21日 14:26",
+  "timestamp": "2026-12-21T22:24:24.503348",
+  "generated": "2026年12月21日 22:24",
   "scores": {
     "USD": 2,
     "JPY": 1,
@@ -58,6 +58,11 @@
   "news": [
     {
       "source": "Fed",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be m"
+    },
+    {
+      "source": "Fed",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regu"
     },
@@ -95,11 +100,6 @@
       "source": "Fed",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer fund"
-    },
-    {
-      "source": "Fed",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit"
     },
     {
       "source": "MarketWatch",
@@ -159,57 +159,57 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 4.99,
+    "US_10Y": 4.98,
     "JP_10Y": 2.64,
     "DE_10Y": 3.2955,
     "GB_10Y": 5.1974,
     "AU_10Y": 4.993,
-    "DIFF_USDJPY": 2.35,
-    "DIFF_EURUSD": -1.69,
-    "DIFF_GBPUSD": 0.21,
-    "DIFF_AUDUSD": 0.0
+    "DIFF_USDJPY": 2.34,
+    "DIFF_EURUSD": -1.68,
+    "DIFF_GBPUSD": 0.22,
+    "DIFF_AUDUSD": 0.01
   },
   "prices": {
     "USDJPY": {
-      "today_open": 161.77885,
-      "today_close": 161.75963,
-      "prev_close": 161.76508,
-      "diff": -0.0055,
-      "diff_pct": -0.0
+      "today_open": 161.61902,
+      "today_close": 161.62416,
+      "prev_close": 161.61504,
+      "diff": 0.0091,
+      "diff_pct": 0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.75963,
-      "sma20": 161.291,
-      "sma50": 159.9756,
-      "sma200": 159.4121,
+      "latest": 161.62416,
+      "sma20": 161.3247,
+      "sma50": 160.0468,
+      "sma200": 159.4178,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 87.9,
+      "rsi14": 75.0,
       "high20": 162.2706,
       "low20": 160.1433,
       "high60": 162.2706,
-      "low60": 156.0687,
-      "chg5d_pct": -0.3,
-      "chg20d_pct": 0.55
+      "low60": 156.6612,
+      "chg5d_pct": 0.1,
+      "chg20d_pct": 0.51
     },
     "EURUSD": {
-      "latest": 1.07073,
-      "sma20": 1.0777,
-      "sma50": 1.0933,
-      "sma200": 1.1312,
+      "latest": 1.07039,
+      "sma20": 1.077,
+      "sma50": 1.0923,
+      "sma200": 1.1308,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 28.0,
+      "rsi14": 45.0,
       "high20": 1.0898,
       "low20": 1.0656,
       "high60": 1.1273,
       "low60": 1.0656,
-      "chg5d_pct": 0.4,
-      "chg20d_pct": -1.41
+      "chg5d_pct": -0.22,
+      "chg20d_pct": -1.25
     }
   }
 }
