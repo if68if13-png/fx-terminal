@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-22T13:35:56.119180",
-  "generated": "2026年12月22日 13:35",
+  "timestamp": "2026-12-22T20:42:06.834069",
+  "generated": "2026年12月22日 20:42",
   "scores": {
     "USD": 2,
     "JPY": 1,
@@ -102,6 +102,11 @@
       "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer fund"
     },
     {
+      "source": "Investing",
+      "title": "GPT-Powered Bitrue AI Bot Celebrates GPT-Ada Launch with Special Rewards for Crypto Traders",
+      "summary": ""
+    },
+    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -171,45 +176,45 @@
   },
   "prices": {
     "USDJPY": {
-      "today_open": 161.61902,
-      "today_close": 161.62928,
-      "prev_close": 161.61504,
-      "diff": 0.0142,
+      "today_open": 161.67074,
+      "today_close": 161.68686,
+      "prev_close": 161.66834,
+      "diff": 0.0185,
       "diff_pct": 0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.62928,
-      "sma20": 161.3249,
-      "sma50": 160.0469,
-      "sma200": 159.4178,
+      "latest": 161.68686,
+      "sma20": 161.3774,
+      "sma50": 160.1066,
+      "sma200": 159.4248,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 75.0,
+      "rsi14": 76.6,
       "high20": 162.2706,
       "low20": 160.1433,
       "high60": 162.2706,
       "low60": 156.6612,
-      "chg5d_pct": 0.11,
-      "chg20d_pct": 0.51
+      "chg5d_pct": 0.01,
+      "chg20d_pct": 0.63
     },
     "EURUSD": {
-      "latest": 1.07009,
-      "sma20": 1.077,
-      "sma50": 1.0923,
-      "sma200": 1.1308,
+      "latest": 1.07021,
+      "sma20": 1.0764,
+      "sma50": 1.0913,
+      "sma200": 1.1304,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 45.0,
+      "rsi14": 30.6,
       "high20": 1.0898,
       "low20": 1.0656,
       "high60": 1.1273,
       "low60": 1.0656,
-      "chg5d_pct": -0.25,
-      "chg20d_pct": -1.27
+      "chg5d_pct": 0.16,
+      "chg20d_pct": -1.11
     }
   }
 }
