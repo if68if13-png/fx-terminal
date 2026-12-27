@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-26T21:27:36.218158",
-  "generated": "2026年12月26日 21:27",
+  "timestamp": "2026-12-27T04:38:55.071527",
+  "generated": "2026年12月27日 04:38",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -102,6 +102,11 @@
       "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer fund"
     },
     {
+      "source": "Investing",
+      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "summary": ""
+    },
+    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -169,18 +174,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 161.99044,
-      "today_close": 161.97218,
+      "today_close": 161.91877,
       "prev_close": 161.99024,
-      "diff": -0.0181,
-      "diff_pct": -0.01
+      "diff": -0.0715,
+      "diff_pct": -0.04
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 161.97218,
-      "sma20": 161.6585,
-      "sma50": 160.4,
-      "sma200": 159.4579,
+      "latest": 161.91877,
+      "sma20": 161.6558,
+      "sma50": 160.3989,
+      "sma200": 159.4577,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -189,11 +194,11 @@
       "low20": 160.1433,
       "high60": 162.4475,
       "low60": 156.9716,
-      "chg5d_pct": 0.19,
-      "chg20d_pct": 1.03
+      "chg5d_pct": 0.15,
+      "chg20d_pct": 0.99
     },
     "EURUSD": {
-      "latest": 1.07231,
+      "latest": 1.07234,
       "sma20": 1.0737,
       "sma50": 1.0875,
       "sma200": 1.1287,
@@ -205,7 +210,7 @@
       "low20": 1.0647,
       "high60": 1.1273,
       "low60": 1.0647,
-      "chg5d_pct": 0.16,
+      "chg5d_pct": 0.17,
       "chg20d_pct": -1.37
     }
   }
