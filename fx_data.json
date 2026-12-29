@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-29T16:59:15.993074",
-  "generated": "2026年12月29日 16:59",
+  "timestamp": "2026-12-29T23:11:20.038167",
+  "generated": "2026年12月29日 23:11",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -97,11 +97,6 @@
       "summary": "Federal Reserve Board announces approval of application by First Bancorp"
     },
     {
-      "source": "Fed",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer fund"
-    },
-    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -168,45 +163,45 @@
   },
   "prices": {
     "USDJPY": {
-      "today_open": 162.62614,
-      "today_close": 162.72435,
-      "prev_close": 162.62416,
-      "diff": 0.1002,
-      "diff_pct": 0.06
+      "today_open": 162.75249,
+      "today_close": 162.72891,
+      "prev_close": 162.74984,
+      "diff": -0.0209,
+      "diff_pct": -0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 162.72435,
-      "sma20": 161.8275,
-      "sma50": 160.5825,
-      "sma200": 159.4835,
+      "latest": 162.72891,
+      "sma20": 161.8813,
+      "sma50": 160.662,
+      "sma200": 159.4962,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 77.6,
+      "rsi14": 65.5,
       "high20": 162.9134,
-      "low20": 160.751,
+      "low20": 160.7868,
       "high60": 162.9134,
-      "low60": 157.0238,
-      "chg5d_pct": 0.48,
-      "chg20d_pct": 0.98
+      "low60": 157.2705,
+      "chg5d_pct": 0.51,
+      "chg20d_pct": 0.65
     },
     "EURUSD": {
-      "latest": 1.064,
-      "sma20": 1.0713,
-      "sma50": 1.0853,
-      "sma200": 1.1278,
+      "latest": 1.06269,
+      "sma20": 1.0706,
+      "sma50": 1.0842,
+      "sma200": 1.1273,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 28.9,
-      "high20": 1.0898,
-      "low20": 1.0639,
+      "rsi14": 37.6,
+      "high20": 1.0849,
+      "low20": 1.0621,
       "high60": 1.1273,
-      "low60": 1.0639,
-      "chg5d_pct": -0.63,
-      "chg20d_pct": -2.23
+      "low60": 1.0621,
+      "chg5d_pct": -0.72,
+      "chg20d_pct": -1.27
     }
   }
 }
