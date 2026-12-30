@@ -1,13 +1,13 @@
 {
-  "generated_at_jst": "2026-12-30 08:11 JST",
+  "generated_at_jst": "2026-12-30 14:15 JST",
   "horizon_months": 18,
   "source_status": {
     "boj": "live (16件)",
     "ecb": "live (16件)",
-    "mag7": "live (53件)"
+    "mag7": "live (56件)"
   },
   "note": "confirmed=false は公表ルールから算出した予定日。前後する場合があります。",
-  "count": 112,
+  "count": 115,
   "events": [
     {
       "date": "2027-01-01",
@@ -151,6 +151,20 @@
     },
     {
       "date": "2027-02-03",
+      "time": "05:30",
+      "tz": "JST",
+      "title": "アルファベット (GOOGL) 決算発表",
+      "short": "★★★ GOOGL決算",
+      "category": "earnings",
+      "country": "US",
+      "impact": "high",
+      "note": "米引け後発表。日本時間は翌朝",
+      "confirmed": true,
+      "source": "smartcalendars.ai (自動更新ics)",
+      "id": "2027-02-03|アルファベット (GOOGL) 決算発表"
+    },
+    {
+      "date": "2027-02-03",
       "time": "17:00",
       "tz": "JST",
       "title": "ユーロ圏 サービス業・総合PMI 確報",
@@ -162,6 +176,34 @@
       "confirmed": false,
       "source": "S&P Global (公表ルールから算出)",
       "id": "2027-02-03|ユーロ圏 サービス業・総合PMI 確報"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "05:30",
+      "tz": "JST",
+      "title": "アップル (AAPL) 決算発表",
+      "short": "★★★ AAPL決算",
+      "category": "earnings",
+      "country": "US",
+      "impact": "high",
+      "note": "米引け後発表。日本時間は翌朝",
+      "confirmed": true,
+      "source": "smartcalendars.ai (自動更新ics)",
+      "id": "2027-02-04|アップル (AAPL) 決算発表"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "05:30",
+      "tz": "JST",
+      "title": "アマゾン (AMZN) 決算発表",
+      "short": "★★★ AMZN決算",
+      "category": "earnings",
+      "country": "US",
+      "impact": "high",
+      "note": "米引け後発表。日本時間は翌朝",
+      "confirmed": true,
+      "source": "smartcalendars.ai (自動更新ics)",
+      "id": "2027-02-04|アマゾン (AMZN) 決算発表"
     },
     {
       "date": "2027-02-04",
