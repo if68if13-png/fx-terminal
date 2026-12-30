@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T13:46:30.907179",
-  "generated": "2026年12月30日 13:46",
+  "timestamp": "2026-12-30T21:04:51.952155",
+  "generated": "2026年12月30日 21:04",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -58,6 +58,11 @@
   "news": [
     {
       "source": "Fed",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+    },
+    {
+      "source": "Fed",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be m"
     },
@@ -92,11 +97,6 @@
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     },
     {
-      "source": "Fed",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "summary": "Federal Reserve Board announces approval of application by First Bancorp"
-    },
-    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -104,33 +104,33 @@
   ],
   "cot": {
     "CHF": {
-      "long": 101003,
-      "short": 64250,
-      "net": 36753,
+      "long": 98421,
+      "short": 63857,
+      "net": 34564,
       "bias": "🟢ロング優勢"
     },
     "GBP": {
-      "long": 41659,
+      "long": 42336,
       "short": 0,
-      "net": 41659,
+      "net": 42336,
       "bias": "🟢ロング優勢"
     },
     "JPY": {
-      "long": 18971,
-      "short": 618,
-      "net": 18353,
+      "long": 19436,
+      "short": 908,
+      "net": 18528,
       "bias": "🟢ロング優勢"
     },
     "EUR": {
-      "long": 18971,
-      "short": 618,
-      "net": 18353,
+      "long": 19436,
+      "short": 908,
+      "net": 18528,
       "bias": "🟢ロング優勢"
     },
     "AUD": {
-      "long": 301376,
-      "short": 139743,
-      "net": 161633,
+      "long": 296003,
+      "short": 139856,
+      "net": 156147,
       "bias": "🟢ロング優勢"
     }
   },
@@ -143,7 +143,7 @@
     ],
     "AUD": [
       "[中銀] 利下げ方向 (金利差方向)",
-      "[COT] 🟢ロング優勢 (ネット:+161,633)"
+      "[COT] 🟢ロング優勢 (ネット:+156,147)"
     ],
     "NZD": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -163,45 +163,45 @@
   },
   "prices": {
     "USDJPY": {
-      "today_open": 162.75249,
-      "today_close": 162.47713,
-      "prev_close": 162.74984,
-      "diff": -0.2727,
-      "diff_pct": -0.17
+      "today_open": 162.41263,
+      "today_close": 162.38991,
+      "prev_close": 162.41088,
+      "diff": -0.021,
+      "diff_pct": -0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 162.47713,
-      "sma20": 161.8687,
-      "sma50": 160.6569,
-      "sma200": 159.4949,
+      "latest": 162.38991,
+      "sma20": 161.9146,
+      "sma50": 160.7065,
+      "sma200": 159.5051,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
-      "rsi14": 65.5,
+      "rsi14": 71.9,
       "high20": 162.9134,
       "low20": 160.7868,
       "high60": 162.9134,
       "low60": 157.2705,
-      "chg5d_pct": 0.36,
-      "chg20d_pct": 0.49
+      "chg5d_pct": 0.25,
+      "chg20d_pct": 0.61
     },
     "EURUSD": {
-      "latest": 1.06108,
-      "sma20": 1.0705,
-      "sma50": 1.0842,
-      "sma200": 1.1273,
+      "latest": 1.0598,
+      "sma20": 1.0695,
+      "sma50": 1.0832,
+      "sma200": 1.1268,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
-      "rsi14": 37.6,
-      "high20": 1.0849,
-      "low20": 1.0596,
+      "rsi14": 30.0,
+      "high20": 1.0795,
+      "low20": 1.0595,
       "high60": 1.1273,
-      "low60": 1.0596,
-      "chg5d_pct": -0.87,
-      "chg20d_pct": -1.42
+      "low60": 1.0595,
+      "chg5d_pct": -1.01,
+      "chg20d_pct": -1.71
     }
   }
 }
