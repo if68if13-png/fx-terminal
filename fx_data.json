@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T21:04:51.952155",
-  "generated": "2026年12月30日 21:04",
+  "timestamp": "2026-12-31T05:18:41.106669",
+  "generated": "2026年12月31日 05:18",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -151,31 +151,31 @@
   },
   "rates": {
     "US_FF": 3.88,
-    "US_10Y": 5.04,
+    "US_10Y": 5.07,
     "JP_10Y": 2.64,
     "DE_10Y": 3.2955,
     "GB_10Y": 5.1974,
     "AU_10Y": 4.993,
-    "DIFF_USDJPY": 2.4,
-    "DIFF_EURUSD": -1.74,
-    "DIFF_GBPUSD": 0.16,
-    "DIFF_AUDUSD": -0.05
+    "DIFF_USDJPY": 2.43,
+    "DIFF_EURUSD": -1.77,
+    "DIFF_GBPUSD": 0.13,
+    "DIFF_AUDUSD": -0.08
   },
   "prices": {
     "USDJPY": {
       "today_open": 162.41263,
-      "today_close": 162.38991,
+      "today_close": 162.41612,
       "prev_close": 162.41088,
-      "diff": -0.021,
-      "diff_pct": -0.01
+      "diff": 0.0052,
+      "diff_pct": 0.0
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 162.38991,
-      "sma20": 161.9146,
-      "sma50": 160.7065,
-      "sma200": 159.5051,
+      "latest": 162.41612,
+      "sma20": 161.9159,
+      "sma50": 160.707,
+      "sma200": 159.5052,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -184,11 +184,11 @@
       "low20": 160.7868,
       "high60": 162.9134,
       "low60": 157.2705,
-      "chg5d_pct": 0.25,
-      "chg20d_pct": 0.61
+      "chg5d_pct": 0.26,
+      "chg20d_pct": 0.63
     },
     "EURUSD": {
-      "latest": 1.0598,
+      "latest": 1.05927,
       "sma20": 1.0695,
       "sma50": 1.0832,
       "sma200": 1.1268,
@@ -197,11 +197,11 @@
       "vs_sma200": "下",
       "rsi14": 30.0,
       "high20": 1.0795,
-      "low20": 1.0595,
+      "low20": 1.0586,
       "high60": 1.1273,
-      "low60": 1.0595,
-      "chg5d_pct": -1.01,
-      "chg20d_pct": -1.71
+      "low60": 1.0586,
+      "chg5d_pct": -1.06,
+      "chg20d_pct": -1.76
     }
   }
 }
