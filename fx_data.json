@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T05:41:17.225636",
-  "generated": "2027年01月01日 05:41",
+  "timestamp": "2027-01-01T14:38:09.969210",
+  "generated": "2027年01月01日 14:38",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -97,6 +97,11 @@
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     },
     {
+      "source": "Investing",
+      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "summary": ""
+    },
+    {
       "source": "MarketWatch",
       "title": "U.S. productivity slows down in fourth quarter while unit labor costs accelerate",
       "summary": ""
@@ -164,18 +169,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 162.94308,
-      "today_close": 163.02984,
+      "today_close": 162.98019,
       "prev_close": 162.94792,
-      "diff": 0.0819,
-      "diff_pct": 0.05
+      "diff": 0.0323,
+      "diff_pct": 0.02
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 163.02984,
-      "sma20": 162.0288,
-      "sma50": 160.7815,
-      "sma200": 159.5212,
+      "latest": 162.98019,
+      "sma20": 162.0263,
+      "sma50": 160.7805,
+      "sma200": 159.521,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -184,11 +189,11 @@
       "low20": 160.7868,
       "high60": 163.3568,
       "low60": 157.2705,
-      "chg5d_pct": 0.68,
-      "chg20d_pct": 1.07
+      "chg5d_pct": 0.65,
+      "chg20d_pct": 1.04
     },
     "EURUSD": {
-      "latest": 1.05378,
+      "latest": 1.05419,
       "sma20": 1.068,
       "sma50": 1.082,
       "sma200": 1.1263,
@@ -200,8 +205,8 @@
       "low20": 1.0533,
       "high60": 1.1273,
       "low60": 1.0533,
-      "chg5d_pct": -1.46,
-      "chg20d_pct": -2.34
+      "chg5d_pct": -1.42,
+      "chg20d_pct": -2.3
     }
   }
 }
