@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-02T05:05:21.818591",
-  "generated": "2027年01月02日 05:05",
+  "timestamp": "2027-01-02T13:08:43.403138",
+  "generated": "2027年01月02日 13:08",
   "scores": {
-    "USD": 2,
+    "USD": 3,
     "JPY": 0,
     "EUR": 0,
     "GBP": 2,
@@ -15,23 +15,23 @@
     {
       "pair": "AUDUSD",
       "direction": "強くショート",
-      "diff": -3,
+      "diff": -4,
       "base_score": -1,
-      "quote_score": 2
+      "quote_score": 3
     },
     {
       "pair": "USDJPY",
-      "direction": "ロング優勢",
-      "diff": 2,
-      "base_score": 2,
+      "direction": "強くロング",
+      "diff": 3,
+      "base_score": 3,
       "quote_score": 0
     },
     {
       "pair": "EURUSD",
-      "direction": "ショート優勢",
-      "diff": -2,
+      "direction": "強くショート",
+      "diff": -3,
       "base_score": 0,
-      "quote_score": 2
+      "quote_score": 3
     },
     {
       "pair": "GBPJPY",
@@ -43,9 +43,9 @@
     {
       "pair": "GBPUSD",
       "direction": "様子見",
-      "diff": 0,
+      "diff": -1,
       "base_score": 2,
-      "quote_score": 2
+      "quote_score": 3
     },
     {
       "pair": "EURJPY",
@@ -98,7 +98,7 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
       "summary": ""
     },
     {
@@ -141,7 +141,8 @@
   },
   "reasons": {
     "USD": [
-      "[中銀] 利上げ方向 (金利差方向)"
+      "[中銀] 利上げ方向 (金利差方向)",
+      "[強気] Bitcoin drops below $47,000 as Iran war escalation, Fed"
     ],
     "GBP": [
       "[中銀] 利上げ方向 (金利差方向)"
@@ -169,18 +170,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 162.97626,
-      "today_close": 162.976,
+      "today_close": 162.96274,
       "prev_close": 162.97522,
-      "diff": 0.0008,
-      "diff_pct": 0.0
+      "diff": -0.0125,
+      "diff_pct": -0.01
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 162.976,
-      "sma20": 162.1066,
-      "sma50": 160.8445,
-      "sma200": 159.5335,
+      "latest": 162.96274,
+      "sma20": 162.106,
+      "sma50": 160.8442,
+      "sma200": 159.5334,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -189,11 +190,11 @@
       "low20": 160.7868,
       "high60": 163.3568,
       "low60": 157.2705,
-      "chg5d_pct": 0.22,
-      "chg20d_pct": 1.0
+      "chg5d_pct": 0.21,
+      "chg20d_pct": 0.99
     },
     "EURUSD": {
-      "latest": 1.05423,
+      "latest": 1.0546,
       "sma20": 1.0668,
       "sma50": 1.0811,
       "sma200": 1.1257,
@@ -205,8 +206,8 @@
       "low20": 1.053,
       "high60": 1.1273,
       "low60": 1.053,
-      "chg5d_pct": -1.22,
-      "chg20d_pct": -2.21
+      "chg5d_pct": -1.19,
+      "chg20d_pct": -2.18
     }
   }
 }
