@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T21:35:58.604309",
-  "generated": "2027年01月01日 21:35",
+  "timestamp": "2027-01-02T05:05:21.818591",
+  "generated": "2027年01月02日 05:05",
   "scores": {
     "USD": 2,
     "JPY": 0,
@@ -98,7 +98,7 @@
     },
     {
       "source": "Investing",
-      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
       "summary": ""
     },
     {
@@ -169,18 +169,18 @@
   "prices": {
     "USDJPY": {
       "today_open": 162.97626,
-      "today_close": 162.81265,
+      "today_close": 162.976,
       "prev_close": 162.97522,
-      "diff": -0.1626,
-      "diff_pct": -0.1
+      "diff": 0.0008,
+      "diff_pct": 0.0
     }
   },
   "technicals": {
     "USDJPY": {
-      "latest": 162.81265,
-      "sma20": 162.0985,
-      "sma50": 160.8412,
-      "sma200": 159.5326,
+      "latest": 162.976,
+      "sma20": 162.1066,
+      "sma50": 160.8445,
+      "sma200": 159.5335,
       "vs_sma20": "上",
       "vs_sma50": "上",
       "vs_sma200": "上",
@@ -189,14 +189,14 @@
       "low20": 160.7868,
       "high60": 163.3568,
       "low60": 157.2705,
-      "chg5d_pct": 0.12,
-      "chg20d_pct": 0.9
+      "chg5d_pct": 0.22,
+      "chg20d_pct": 1.0
     },
     "EURUSD": {
-      "latest": 1.05478,
+      "latest": 1.05423,
       "sma20": 1.0668,
       "sma50": 1.0811,
-      "sma200": 1.1258,
+      "sma200": 1.1257,
       "vs_sma20": "下",
       "vs_sma50": "下",
       "vs_sma200": "下",
@@ -205,8 +205,8 @@
       "low20": 1.053,
       "high60": 1.1273,
       "low60": 1.053,
-      "chg5d_pct": -1.17,
-      "chg20d_pct": -2.16
+      "chg5d_pct": -1.22,
+      "chg20d_pct": -2.21
     }
   }
 }
